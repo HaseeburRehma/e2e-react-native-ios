@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# generated native project and e2e output
+ios/
+android/
+.e2e/
+*.log
